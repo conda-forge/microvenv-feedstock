@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: microvenv
-  version: 2025.0
+  version: "2026.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/microvenv-${{ version }}.tar.gz
-  sha256: 8a2568a8390a4ffb5af2f05e7642454e03b887e582d192b6316326974eab5d0f
+  sha256: d9858265e4e7e8401d55cb254f0ff8331b9d6c6afc619a527046f92e6509dfae
 
 build:
   number: 0
